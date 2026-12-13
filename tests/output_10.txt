@@ -1,0 +1,60 @@
+
+===== ENCRYPTION / DECRYPTION =====
+1.  Caesar - encrypt
+2.  Caesar - decrypt
+3.  Vigenere - encrypt
+4.  Vigenere - decrypt
+5.  ROT13
+6.  Atbash
+7.  Caesar brute force
+8.  Letter frequency
+9.  Text statistics
+10. Reverse text
+11. Random key
+12. Save last result to file
+13. Load text from file
+14. History
+0.  Exit
+Choose an option: Enter text (Enter = last result): Shift 1: Jgnnq
+Shift 2: Ifmmp
+Shift 3: Hello
+Shift 4: Gdkkn
+Shift 5: Fcjjm
+Shift 6: Ebiil
+Shift 7: Dahhk
+Shift 8: Czggj
+Shift 9: Byffi
+Shift 10: Axeeh
+Shift 11: Zwddg
+Shift 12: Yvccf
+Shift 13: Xubbe
+Shift 14: Wtaad
+Shift 15: Vszzc
+Shift 16: Uryyb
+Shift 17: Tqxxa
+Shift 18: Spwwz
+Shift 19: Rovvy
+Shift 20: Qnuux
+Shift 21: Pmttw
+Shift 22: Olssv
+Shift 23: Nkrru
+Shift 24: Mjqqt
+Shift 25: Lipps
+
+===== ENCRYPTION / DECRYPTION =====
+1.  Caesar - encrypt
+2.  Caesar - decrypt
+3.  Vigenere - encrypt
+4.  Vigenere - decrypt
+5.  ROT13
+6.  Atbash
+7.  Caesar brute force
+8.  Letter frequency
+9.  Text statistics
+10. Reverse text
+11. Random key
+12. Save last result to file
+13. Load text from file
+14. History
+0.  Exit
+Choose an option: Goodbye!

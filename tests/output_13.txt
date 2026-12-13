@@ -1,0 +1,36 @@
+
+===== ENCRYPTION / DECRYPTION =====
+1.  Caesar - encrypt
+2.  Caesar - decrypt
+3.  Vigenere - encrypt
+4.  Vigenere - decrypt
+5.  ROT13
+6.  Atbash
+7.  Caesar brute force
+8.  Letter frequency
+9.  Text statistics
+10. Reverse text
+11. Random key
+12. Save last result to file
+13. Load text from file
+14. History
+0.  Exit
+Choose an option: Enter text (Enter = last result): Enter key (shift): Caesar encrypted: 
+
+===== ENCRYPTION / DECRYPTION =====
+1.  Caesar - encrypt
+2.  Caesar - decrypt
+3.  Vigenere - encrypt
+4.  Vigenere - decrypt
+5.  ROT13
+6.  Atbash
+7.  Caesar brute force
+8.  Letter frequency
+9.  Text statistics
+10. Reverse text
+11. Random key
+12. Save last result to file
+13. Load text from file
+14. History
+0.  Exit
+Choose an option: Goodbye!
